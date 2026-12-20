@@ -146,7 +146,7 @@
         "min_track_width": 0.0,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -204,6 +204,8 @@
         1.0,
         1.2,
         1.5,
+        1.8,
+        2.0,
         2.5,
         3.0
       ],
@@ -561,7 +563,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "BOM4.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -867,7 +869,7 @@
         "uuid": "7fd30a18-0497-4a77-8f54-7586c8c32bae"
       }
     ],
-    "used_designators": "",
+    "used_designators": "D9-11",
     "variants": []
   },
   "sheets": [
